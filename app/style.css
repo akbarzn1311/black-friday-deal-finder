@@ -1,0 +1,170 @@
+/* Deal Beacon — the look. One font stack, no web fonts, no images: every
+   colour and size is set here so the page needs nothing but this file. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #f4f1ea;
+  color: #1d2733;
+  line-height: 1.45;
+}
+
+a { color: #0b5fff; }
+
+header.hero {
+  background: #14202e;
+  color: #fff;
+  padding: 28px 20px 22px;
+}
+
+.hero-inner { max-width: 1180px; margin: 0 auto; }
+
+.hero h1 {
+  margin: 0 0 6px;
+  font-size: 34px;
+  letter-spacing: -0.5px;
+}
+
+.hero h1 .beacon { color: #ffc53d; }
+
+.hero p { margin: 4px 0; color: #c9d4e0; max-width: 720px; }
+
+.hero .checked { color: #9fb3c8; font-size: 13px; }
+
+main { max-width: 1180px; margin: 0 auto; padding: 18px 20px 40px; }
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #d8d2c4;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.controls input[type="search"] {
+  flex: 1 1 220px;
+  min-width: 180px;
+  padding: 10px 12px;
+  font-size: 15px;
+  border: 1px solid #b9c2cc;
+  border-radius: 8px;
+}
+
+.controls select {
+  padding: 10px 8px;
+  font-size: 14px;
+  border: 1px solid #b9c2cc;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.controls button {
+  padding: 10px 14px;
+  font-size: 14px;
+  border: 1px solid #b9c2cc;
+  border-radius: 8px;
+  background: #eef1f4;
+  cursor: pointer;
+}
+
+.controls label { font-size: 13px; color: #5a6b7d; }
+
+.summary { color: #3d4c5c; margin: 4px 2px 14px; font-size: 14px; }
+.summary #count { font-weight: 700; color: #1d2733; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #d8d2c4;
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+
+.store {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: #5a6b7d;
+}
+
+.verdict {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.verdict-new-low { background: #0f7a3d; color: #fff; }
+.verdict-strong { background: #0b6e7a; color: #fff; }
+.verdict-routine { background: #8a6d1b; color: #fff; }
+
+.card-name { margin: 0; font-size: 16px; line-height: 1.3; }
+.card-cat { margin: 0; font-size: 12px; color: #5a6b7d; }
+
+.card-prices { display: flex; align-items: baseline; gap: 8px; margin-top: 4px; }
+.sale { font-size: 26px; font-weight: 800; color: #14202e; }
+.usual { font-size: 14px; color: #7a8896; text-decoration: line-through; }
+.off {
+  font-size: 14px;
+  font-weight: 800;
+  color: #b3261e;
+  background: #fdecea;
+  padding: 2px 7px;
+  border-radius: 6px;
+}
+
+.card-save { margin: 0; font-size: 13px; font-weight: 700; color: #0f7a3d; }
+.card-evidence { margin: 0; font-size: 13px; color: #3d4c5c; }
+.card-meta { margin: 0; font-size: 12px; color: #7a8896; }
+
+.card-link {
+  margin-top: auto;
+  display: inline-block;
+  text-align: center;
+  background: #14202e;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 10px 12px;
+  border-radius: 8px;
+}
+
+.card-link:hover { background: #0b5fff; }
+
+footer {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 20px 30px;
+  color: #5a6b7d;
+  font-size: 13px;
+}
+
+footer .legend { display: flex; flex-wrap: wrap; gap: 14px; margin: 0 0 10px; }
+footer .legend span { display: inline-flex; align-items: center; gap: 6px; }
+
+@media (max-width: 640px) {
+  .hero h1 { font-size: 26px; }
+  .hero { padding: 20px 16px 16px; }
+  main { padding: 14px 14px 30px; }
+  .sale { font-size: 23px; }
+  .controls input[type="search"] { flex-basis: 100%; }
+}

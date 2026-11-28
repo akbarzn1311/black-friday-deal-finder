@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deal Beacon — Real Black Friday &amp; Cyber Monday Deals 2026</title>
+  <meta name="description" content="A deal finder of real Black Friday and Cyber Monday 2026 deals, each checked by hand: sale price, usual price, discount, store link and check time.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>Deal <span class="beacon">Beacon</span></h1>
+      <p>Real Black Friday &amp; Cyber Monday 2026 deals, checked by hand. Every price below was read from the store or a deals source that names the store — no invented listings, no inflated "was" prices.</p>
+      <p class="checked" id="checked-at">All prices checked 28 Nov 2026, 12:45 UTC.</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="controls">
+      <input type="search" id="search" placeholder="Search a product, store or category…" aria-label="Search deals">
+      <label>Category
+        <select id="category" aria-label="Filter by category"></select>
+      </label>
+      <label>Store
+        <select id="store" aria-label="Filter by store"></select>
+      </label>
+      <label>Min. discount
+        <select id="discount" aria-label="Filter by minimum discount">
+          <option value="0">Any</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Verdict
+        <select id="verdict" aria-label="Filter by verdict">
+          <option value="All">Any verdict</option>
+          <option value="new-low">New low</option>
+          <option value="strong">Strong deal</option>
+          <option value="routine">Routine</option>
+        </select>
+      </label>
+      <label>Sort
+        <select id="sort" aria-label="Sort deals">
+          <option value="discount">Biggest discount</option>
+          <option value="saved">Most dollars saved</option>
+          <option value="price">Lowest price</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </label>
+      <button id="clear" type="button">Clear filters</button>
+    </div>
+
+    <p class="summary"><span id="count"></span> · <span id="summary"></span></p>
+    <div class="grid" id="grid"></div>
+  </main>
+
+  <footer>
+    <p class="legend">
+      <span><span class="verdict verdict-new-low">NEW LOW</span> lowest price seen</span>
+      <span><span class="verdict verdict-strong">STRONG DEAL</span> a big genuine cut</span>
+      <span><span class="verdict verdict-routine">ROUTINE</span> an ordinary discount</span>
+    </p>
+    <p>How to read a deal: the sale price is what the store showed, the crossed-out price is the usual price the same source showed, and the percent is computed from those two numbers — so it always adds up. Each card names where the price was read and when. Prices change during Black Friday week; check the store link before you buy.</p>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
